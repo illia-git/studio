@@ -1,0 +1,22 @@
+# Renders and heavy media stay local (masters live in renders/, backed up outside git)
+renders/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+**/audio/
+**/frames/
+**/out/
+
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+# Claude Code: commit settings.json, keep personal overrides local
+.claude/settings.local.json
