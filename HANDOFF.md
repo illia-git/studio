@@ -1,12 +1,12 @@
 # HANDOFF — studio
 
-Updated: 2026-12-17 · by: setup (illia-hq workspace bootstrap)
+Updated: 2026-12-22 · by: HQ session (status refresh)
 
 ## Now
 - Repo initialised: `CLAUDE.md`, content folders, Postiz + GitHub MCP config, `postiz-publishing` skill.
 
 ## Next
-1. Eli: create `illia-git/studio` (private) and push `main`.
+1. Waits its turn: products come first (`../hq/roadmap.md`, STU-01).
 2. Eli: create a Postiz API key (Postiz → Settings → Developers), `setx POSTIZ_API_KEY ...`, restart VS Code.
 3. In a studio session: `/mcp` → confirm `postiz` connects and the tool names match the skill.
 4. First content: reel + LinkedIn carousel from the first DumbCMP or anelitics artifact.
@@ -22,7 +22,7 @@ Updated: 2026-12-17 · by: setup (illia-hq workspace bootstrap)
 - None.
 
 ## Branches / PRs
-- `main` only (no remote repo yet).
+- `main` only; remote `illia-git/studio`.
 
 ## Artifacts
 - None yet.
