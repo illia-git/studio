@@ -40,7 +40,8 @@ rendered with Eli's reel kit and handed to Postiz as **drafts**. Shared rules: `
 
 ## Voices
 - anelitics: practitioner to practitioner, concrete (show the tag, the request, the fine). US spelling.
-- DumbCMP: founder voice, "dumb = simple". One idea per line. Jargon gets a plain translation.
+- DumbCMP: founder voice, "dumb = simple", but don't overuse "dumb" in copy (Eli). Easy first, then taste. Never "compliant".
+  One idea per line. Jargon gets a plain translation.
 - Run humanizer on captions and long copy. No "game-changer", no emoji walls.
 
 ## Postiz (hosted MCP, `postiz` in `.mcp.json`, key `POSTIZ_API_KEY` set by Eli)
