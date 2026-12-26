@@ -18,6 +18,8 @@ Updated: 2026-12-25 · by: HQ session (first campaign defined)
 
 ## Decisions
 - 2026-12-17: Eli's reel kit (three.js + GSAP + Playwright + ffmpeg, Kokoro/ElevenLabs); no Remotion/Hyperframes.
+- 2026-12-26: the balloon now holds two cookie halves in clamp hands, with crumbs (source: `dumbcmp/docs/brand/character/balloon.py`). Render it in Blender
+  with a transparent background, then place it in the three.js scene.
 - 2026-12-25: reels are screen and balloon, for AI builders, from launch day.
 - 2026-12-17: Postiz Cloud via hosted MCP; Claude creates drafts only.
 
