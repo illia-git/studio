@@ -1,6 +1,6 @@
 # HANDOFF — studio
 
-Updated: 2026-12-25 · by: HQ session (first campaign defined)
+Updated: 2026-12-26 · by: HQ session (first campaign defined)
 
 ## Now
 - Repo initialised: `CLAUDE.md`, content folders, Postiz + GitHub MCP config, `postiz-publishing` skill.
@@ -11,6 +11,7 @@ Updated: 2026-12-25 · by: HQ session (first campaign defined)
 3. In a studio session: `/mcp` → confirm `postiz` connects and the tool names match the skill.
 4. First campaign: Instagram reels for people who build apps with AI. Screen recordings plus the balloon character: an ugly banner, then
    the matched one. No filming. Message: easy first, then taste (`../hq/decisions/2026-12-25-dumbcmp-positioning-taste.md`).
+   Second format idea (not decided): a numbered list, one small visual per point, under 25 seconds, such as "10 things that load before you click Accept".
    Use made-up apps, never a real company's site as the bad example. Never say "compliant".
 
 ## Blocked
